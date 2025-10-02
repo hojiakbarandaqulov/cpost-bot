@@ -1,0 +1,482 @@
+spring:
+  liquibase:
+    enabled: false
+    change-log: classpath:db/migration/changelog-master.xml
+    default-schema: public
+    drop-first: false
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: "jdbc:postgresql://141.105.64.233:5435/cpostbot"
+    username: "cpost"
+    password: "6774162"
+
+#    url: "jdbc:postgresql://localhost:5432/cpostbot"
+#    username: cpost
+#    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  profiles:
+    active: 141.105.64.233
+server:
+  port: 9093
+#  ssl:
+#    enabled: true
+bot:
+#  token: "6580596084:AAF5iY3unP_NEAwGBQ-qhXjnrSkCj7BELI4"
+  token: "7910365576:AAHApI7aLA7C19ypAwmsT7E2t7uOoqMKPuw"
+  admin:
+    config:
+      main: "Asosiy menyu"
+      currency: ""
+      price: ""
+  config:
+    chooseLang: "Assalomu alaykum. Tilni tanlang\n\nЗдравствуйте. Выберите язык\n\nHello. Choose language"
+  images:
+    passport_series_file_id: "AgACAgIAAxkBAAOmZcFfntP-GUeevEYlURb-J36kW7EAAkjVMRv0qhBKT1OyWrYFa_EBAAMCAANzAAM0BA"
+    pinfl_file_id: "AgACAgIAAxkBAAOnZcFgVlDEV13swufDgIqOLrryZscAAknVMRv0qhBKRo64istDktsBAAMCAANzAAM0BA"
+    passport_front_file_id: "AgACAgIAAxkBAAIqEGXPgBcWSfZczoECHqTtGIpS9CmnAAKs0zEbvQGBSmLl8XFPkzyiAQADAgADeAADNAQ"
+    passport_back_file_id: "AgACAgIAAxkBAAIqEWXPgB28dGjdYYeYjdvlGmSt4NrKAAKr0zEbvQGBSn8w0T8XeYqBAQADAgADeQADNAQ"
+    instruction_file_id: "AgACAgIAAxkBAAIrsGXPl4fauhjFjvJ7Y-Sgr4QgcKuuAAKf1DEbqcmASotvC_C9JhcoAQADAgADeAADNAQ"
+#    passport_file_id: "AgACAgIAAxkBAAOoZcFggHhvSheDHliAKGXKSmC7HY8AAkrVMRv0qhBK_qkClH3TKFYBAAMCAANzAAM0BA"
+#    id_card_file_id: "AgACAgIAAxkBAAOpZcFgrWTzwuq2IEgq5V9HosXq-_UAAkvVMRv0qhBK39M5FXM-i-gBAAMCAANzAAM0BA"
+
+  uz:
+    init: "Assalomu alaykum! “CPOST”ning rasmiy telegram botiga hush kelibsiz!
+     Botdan to’liq foydalanish uchun %s kanaliga a’zo bo’lishinigiz kerak!"
+#     Botdan to’liq foydalanish uchun \n 1) %s \n 2) %s kanallariga a’zo bo’lishinigiz kerak!"
+    welcome: "Assalomu alaykum. 🌟 Xush kelibsiz!"
+    joinError: "❌️A'zolik tasdiqlanmadi!"
+    chooseLang: "Tilni tanlang!"
+    chooseMenu: "Kerakli bo'limni tanlang!"
+    calculator:
+      text: "Hurmatli mijoz tarifni tanlang!"
+      text2: "Necha kilogramm yuk olmoqchisiz?"
+      resultText: "Sizning %s kg %s yukingizni narxi\n\nToshkent ofisigacha yetkazib berish $ %s\n\nViloyat markazigacha yetkazib berish $ %s bo’ladi"
+      errorText: "Og'irlik noto'g'ri kiritildi!"
+    about:
+      contact:
+        file_id: "AgACAgIAAxkBAAEBAfll3s8rfVImZR847I-1KiPf6GKjcgACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+        caption: "📍Bizning Toshkentdagi manzilimiz:\n
+        (Ichkariroqda)\n\n
+        🚈 Metro: Novza bekati\n
+        🚌 Avtobus: 9T, 127\n\n
+        📍  <a href='https://yandex.com/maps/-/CDBSQVYf'>Yandex Maps</a>\n
+        📍  <a href='https://maps.app.goo.gl/BVb2y7eTdteoG1kZ7'>Google Maps</a>\n
+        📍  <a href='https://go.2gis.com/z3bnl'>2Gis Maps</a>\n\n
+        ☎️ Murojaat uchun:\n
+        📞 Aloqa: +998901134477\n
+        🧑🏻‍💻 @cpost_uz"
+        location:
+          long: "69.223059"
+          lat: "41.288224"
+      videos:
+        use:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        check:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        china_prog:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+      about:
+       file_id: "AgACAgIAAxkBAAEBAZBl3snzJvlVwMTQ1AkuLTnmlqiy0AACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+       caption: "📌 CPOST – transport, logistika va savdo xizmatlari bozorida 10 yilga yaqin muvaffaqiyatli tajribaga ega cargo logistika kompaniya.\n
+      📌 Biz Xitoydan tovarlarni yetkazib berish, maxsulotlat topib berish, xaridlar va savdo aloqalarini o`rnatishga ixtisoslashganmiz.\n\n
+      ✅ Bizning xizmatlarimiz\n
+       - Logistika xizmatlari\n
+       - Uskuna, texnika, qurilmalar topish\n
+       - Savdo aloqalari yordam\n
+       - Tovar sotib olish xizmatlari\n
+       ℹ️ CPOST - Cargo Express Delivery Service\n\n
+       <a href='https://cpost-express.uz'>Websayt</a> | <a href='https://www.instagram.com/cpostuz'>Instagram</a> | <a href='https://t.me/cpostuz'>Telegram</a>"
+      services:
+        avia:
+          file_id: "AgACAgIAAxkBAAEBAZdl3stCAqBZaJ2CIwkcTRvaD8fsLwAC09IxG25l-EoFA6goR1LdXQEAAwIAA3kAAzQE"
+          caption: "✈️ AVIA KARGO YO`NALISHI: \n\n
+          🔘 Minimal og'irlik yo`q\n
+          🔘 Buyurtma Xitoydagi omborga yetib kelgandan boshlab 7~14 kun ichida keladi.\n
+          🔘 Ushbu yo'nalish buyurtmani tezroq qabul qilib olishni xoxlagan mijozlarimiz uchun tavfsiya etiladi\n\n
+          👑 TARIF REJA NARXLARI:\n\n
+          📦 0kg ~ 1kg = 11$/KG\n
+          📦 1kg ~ 6kg = 10.5$/KG\n
+          📦 6kg ~ 30kg = 10$/KG\n
+          📦 30kg + = 9.5$/KG\n\n
+          📦 SERIYA YUK: 11.5$/KG\n\n\n
+          ❌ TAQIQLANGAN MAXSULOTLAR:\n
+          - Suyuqliklar, parfumeriya va h.k\n
+          - Batareyka va akkumlyatorli jihozlar\n
+          - Sovuq qurollar\n
+          - Dorilar va tibbiyot anjomlari\n
+          - Brend maxsulotlar\n
+          - Telefon, noutbook\n
+          - Qimmatbaxo metall va toshlar\n
+          - Istemol qilinuvchi maxsulotlar\n
+          - Sim-karta va GPS li maxsulotlar\n
+          - Kukunsimon maxsulotlar"
+        auto:
+          file_id: "AgACAgIAAxkBAAEBAZll3stZJv9BdB1cEpao7Ch8IA3BjQAC1NIxG25l-EpQhq-CKtLcPAEAAwIAA3gAAzQE"
+          caption: "🚛 AVTO KARGO YO'NALISHI: \n\n
+          🔘 Minimalka yo'q\n
+          🔘 Buyurtma Xitoydagi omborga yetib kelgan kundan boshlab 15~25 kun ichida keladi. \n
+          🔘 Ushbu yo`nalish buyurtmani tan narxini sezirlarni arzonro tushishini xoxlaganla uchun mos hisoblanadi\n\n
+          👑 TARIF REJA NARXLARI:\n\n
+          📌 ODDIY MAXSULOTLAR:\n\n
+          📦 0kg ~ 1kg = 9$/KG\n
+          📦 1kg ~ 15kg = 8.5$/KG\n
+          📦 15kg +  = 8$/KG\n\n
+          📌 BATAREYKA, AKKUMLYATOR, BREND, SUYUQLIKLAR, PARFUMERIYA:\n\n
+          📦 0kg ~ 1kg = 10$/KG\n
+          📦 1kg+ = 9.5$/KG\n\n
+          ❌ TAQIQLANGAN MAXSULOTLAR: \n
+          - Sovuq qurollar\n
+          - Dorilar va tibbiyot anjomlari\n
+          - Telefon\n
+          - Qimmatbaxo metall va toshlar\n
+          - Istemol qilinuvchi maxsulotlar\n
+          - Sim-karta va GPS li maxsulotlar"
+    search:
+      cargo: "Cargo IDni kiriting!"
+      trek: "Trek IDni kiriting!"
+      notFound: "❌❌❌❌❌❌❌❌❌❌❌❌❌\nHozircha hech qanday ma’lumot topilmadi, iltimos keyinroq urinib ko’ring"
+    registration:
+      name: "🪪 Ro'yxatdan o'tishingiz va CargoID olishingiz uchun siz quyidagi ketma-ketlikni to'ldirishingiz kerak bo'ladi:\n\n 🔖 Ism-familyangizni kiriting: \n<i> Namuna: Fakhrinddinov Azamatjon</i> \n\n ❗️Eslatma: Hurmatli mijiz agar passport yoki ID kartadagi ism-familyanigizni kiritmasangiz sizning so'rovingiz bekor qilinishi mumkin!"
+      phone: "☎️ Telefon raqamingizni kiriting:\n\n <i>Namuna: +998901234567</i>"
+      passportSeries: "🪪 Passport seriya raqamingizni kiriting:\n\n Namuna yuqoridagi rasmdagi: AA0000001 \n\n ❗️Eslatma: Hurmatli mijiz agar passport yoki ID kartadagi seria raqamingizni kiritmasangiz sizning so'rovingiz bekor qilinishi mumkin!"
+      pinfl: "🪪 Passport JShShIR(PINFL) raqamingizni kiriting:\n\n Namuna yuqoridagi rasmdagi: 30101800050014 \n\n ❗️Eslatma: Hurmatli mijiz agar passport yoki ID kartadagi JShShIR(Pinfl) raqamingizni kiritmasangiz sizning so'rovingiz bekor qilinishi mumkin!"
+      dateOfBirth: "🔢 Passportdagi tug'ilgan kun, oy, yilingiz:\n\n<i>Namuna: 24.04.2004</i>"
+      address: "🏡 To'liq manzilingizni kiriting:\n\n <i>Namuna: Toshkent shahri, Yunusobod tumani 10-kvartal, 65/4/45</i>"
+      branch: "📍 O'zingizga qulay filialni tanlang:"
+      passport: "🪪 Passportingizni old tarafini yuklang(JShShIR va Seria raqamini tasdiqlash uchun): Namuna yuqoridagi rasmda\n\n
+      ‼️Eslatma: Faqat O’zbekiston respublikasi biometrik passporti yoki ID Kartasi bo’lishi shart, aks holda sizning so’rovingiz qabul qilinmaydi!"
+      passportBack: "🪪 Passportingizni orqa tarafini yuklang(JShShIR va Seria raqamini tasdiqlash uchun): Namuna yuqoridagi rasmda\n\n
+      ‼️️Eslatma: Faqat O’zbekiston respublikasi biometrik passporti yoki ID Kartasi bo’lishi shart, aks holda sizning so’rovingiz qabul qilinmaydi!"
+      confirm: "✅ Ma'lumotlaringiz to'g'riligini tasdiqlaysizmi?"
+      confirmCaption: "🪪Ism-Familya: %s\n☎️Telefon: %s\nPassport: %s\n🪪Pinfl: %s\n🔢Tug'ilgan kun: %s\n🏡Manzil: %s\n📍Filial: %s"
+      message: "🥳 Sizning #%s raqamli so'rovingiz qabul qilindi!"
+      warehouse: "№%s so'rovingiz bo'yicha sizga\n\n
+      ✈️🆔 Avia Cargo ID: <b>%s</b>\n\n
+      ✈️ Avia sklad manzili:\n
+      <a><code>收货人: %s \n
+      手机号码: 18335530701 \n
+      北京市顺义区南法信旭辉空港中心C座1004 %s</code></a>📌
+      (ushbu stiker yonidagi textni bosish orqali siz ushbu manzilni kopya qilib olishingiz mumkin)\n\n
+      Avia post code: <a><code>101399</code></a>📌\n\n
+      **********\n\n
+      🚗🆔 Avto Cargo ID: <b>%s</b> \n\n
+      🚗 Avto sklad manzili:\n
+      <a><code>收货人: %s \n
+      艾力: 13106720815 \n
+      地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a>📌
+      (ushbu stiker yonidagi textni bosish orqali siz ushbu manzilni kopya qilib olishingiz mumkin)\n\n
+      Avto post code: <a><code>510440</code></a>📌"
+      info: "Hurmatli mijoz sizning ma'lumotlaringiz \n\n
+      ✈️🆔 Avia Cargo ID: <b>%s</b> \n\n
+                        ✈️ Avia sklad manzili:\n
+                        <a><code>收货人: %s \n
+                        手机号码: 18335530701 \n
+                        北京市顺义区南法信旭辉空港中心C座1004 %s</code></a>📌
+                        (ushbu stiker yonidagi textni bosish orqali siz ushbu manzilni kopya qilib olishingiz mumkin)\n\n
+                        Avia post code: <a><code>101399</code></a>📌\n\n
+                        **********\n\n
+                        🚗🆔 Avto Cargo ID: <b>%s</b> \n\n
+                        🚗 Avto sklad manzili:\n
+                        <a><code>收货人: %s \n
+                        艾力: 13106720815 \n
+                        地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a>📌
+                        (ushbu stiker yonidagi textni bosish orqali siz ushbu manzilni kopya qilib olishingiz mumkin)\n\n
+                        Avto post code: <a><code>510440</code></a>📌"
+      instruction_text: "❗️Hurmatli mijoz, ushbu berilgan ID manzil, ma'lumotlarni siz shu namunadagidek 1- va 4- qatorlarga oʻz ID kodingizni yozing!\n\n
+      ❗️❗️❗️Aks holda sizning kargoingiz bilan muammo chiqishi mumkin."
+      instruction_text_last: "🎯 Ilovaga kirib huddi shunday to’ldirganingizdan keyin ekranni rasmga(skrinshot) olib, sizga bot tomonidan berilgan ID kod va manzilni ushbu @cpost_uz admindan tasdiqlatib olishingiz kerak bo’ladi."
+
+  ru:
+    init: "Привет! Добро пожаловать в официальный Telegram-бот CPOST!
+     Чтобы полноценно использовать бота, вы должны быть участником каналов %s!"
+#     Чтобы полноценно использовать бота, вы должны быть участником каналов \n 1) %s \n 2) %s!"
+    welcome: "Привет. 🌟Добро пожаловать!"
+    joinError: "❌Членство не подтверждено!"
+    chooseLang: "Выберите язык!"
+    chooseMenu: "Выберите нужный раздел!"
+    calculator:
+      text: "Уважаемый клиент, выберите тариф!"
+      text2: "Сколько килограммов багажа вы хотите взять?"
+      resultText: "Стоимость вашего груза %s кг %s\n\nДоставка до ташкентского офиса составит $ %s\n\nДоставка в областной центр составит $ %s."
+      errorText: "Вес введен неверно!"
+    about:
+      contact:
+        file_id: "AgACAgIAAxkBAAEBAfll3s8rfVImZR847I-1KiPf6GKjcgACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+        caption: "📍Наш адрес в Ташкенте:\n
+        (Внутри)\n\n
+        🚈 Метро: станция Новза.\n
+        🚌 Автобус: 9T, 127\n\n
+        📍  <a href='https://yandex.com/maps/-/CDBSQVYf'>Yandex Maps</a>\n
+        📍  <a href='https://maps.app.goo.gl/BVb2y7eTdteoG1kZ7'>Google Maps</a>\n
+        📍  <a href='https://go.2gis.com/z3bnl'>2Gis Maps</a>\n\n
+        ☎️ Для справки:\n
+        📞 Коммуникация: +998901134477\n
+        🧑🏻‍💻 @cpost_uz"
+        location:
+          long: "69.223059"
+          lat: "41.288224"
+      videos:
+        use:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        check:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        china_prog:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+      about:
+        file_id: "AgACAgIAAxkBAAEBAZBl3snzJvlVwMTQ1AkuLTnmlqiy0AACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+        caption: "📌 CPOST — грузовая логистическая компания с почти 10-летним успешным опытом работы на рынке транспортных, логистических и торговых услуг..\n
+      📌 Мы специализируемся на доставке товаров из Китая, поиске продукции, закупках и установлении торговых отношений.\n\n
+      ✅ Наши слуги\n
+       - Логистические услугиi\n
+       - Поиск оборудования, методик, приборов\n
+       - Поддержка торговых отношений\n
+       - Услуги по закупке товаров\n
+       ℹ️ CPOST - Cargo Express Delivery Service\n\n
+       <a href='https://cpost-express.uz'>Веб-сайт</a> | <a href='https://www.instagram.com/cpostuz'>Instagram</a> | <a href='https://t.me/cpostuz'>Telegram</a>"
+      services:
+        avia:
+          file_id: "AgACAgIAAxkBAAEBAZdl3stCAqBZaJ2CIwkcTRvaD8fsLwAC09IxG25l-EoFA6goR1LdXQEAAwIAA3kAAzQE"
+          caption: "✈️ НАПРАВЛЕНИЕ АВИАГРУЗОВ: \n\n
+          🔘 Минимального веса нет\n
+          🔘 Ваш заказ будет доставлен в течение 7-14 дней с момента поступления на склад в Китае.\n
+          🔘 Этот маршрут рекомендуется для наших клиентов, которые хотят получить свой заказ быстрее.\n\n
+          👑 ЦЕНЫ НА ТАРИФНЫЙ ПЛАН:\n\n
+          📦 0кг ~ 1кг = 11$/КГ\n
+          📦 1кг ~ 6кг = 10.5$/КГ\n
+          📦 6кг ~ 30кг = 10$/КГ\n
+          📦 30кг + = 9.5$/КГ\n\n
+          📦 СЕРИЙНАЯ НАГРУЗКА: 11.5$/КГ\n\n\n
+          ❌ ЗАПРЕЩЕННЫЕ ПРОДУКТЫ:\n
+          - Жидкости, духи и т. д.\n
+          - Батарейное и аккумуляторное оборудование\n
+          - Холодное оружие\n
+          - Лекарства и медицинское оборудование\n
+          - Продукция бренда\n
+          - Телефон, ноутбук\n
+          - Драгоценные металлы и камни\n
+          - Расходные материалы\n
+          - Продукты с SIM-картой и GPS\n
+          - Порошковые продукты"
+        auto:
+          file_id: "AgACAgIAAxkBAAEBAZll3stZJv9BdB1cEpao7Ch8IA3BjQAC1NIxG25l-EpQhq-CKtLcPAEAAwIAA3gAAzQE"
+          caption: "🚛 АВТО ГРУЗОВОЕ НАПРАВЛЕНИЕ: \n\n
+          🔘 Нет минимума\n
+          🔘 Заказ прибудет в течение 15~25 дней с момента поступления на склад в Китае. \n
+          🔘 Это направление подойдет тем, кто хочет ощутить цену заказа дешевле.\n\n
+          👑 ЦЕНЫ НА ТАРИФНЫЙ ПЛАН:\n\n
+          📌 ОБЩИЕ ПРОДУКТЫ:\n\n
+          📦 0кг ~ 1кг = 9$/КГ\n
+          📦 1кг ~ 15кг = 8.5$/КГ\n
+          📦 15кг +  = 8$/КГ\n\n
+          📌 БАТАРЕЯ, АККУМУЛЯТОР, БРЕНД, ЖИДКОСТИ, ПАРФЮМЕРИЯ:\n\n
+          📦 0кг ~ 1кг = 10$/КГ\n
+          📦 1кг+ = 9.5$/КГ\n\n
+          ❌ ЗАПРЕЩЕННЫЕ ПРОДУКТЫ: \n
+          - Холодное оружие\n
+          - Лекарства и медицинское оборудование\n
+          - Телефон\n
+          - Драгоценные металлы и камни\n
+          - Расходные материалы\n
+          - Продукты с SIM-картой и GPS"
+    search:
+      cargo: "Введите идентификатор груза!"
+      trek: "Введите идентификатор трека!"
+      notFound: "❌❌❌❌❌❌❌❌❌❌❌❌❌\nИнформация пока не найдена, повторите попытку позже."
+    registration:
+      name: "🪪 Чтобы зарегистрироваться и получить CargoID, вам необходимо выполнить следующую последовательность действий:\n\n 🔖 Введите свое имя и фамилию: \n<i> Пример: Fakhrinddinov Azamatjon</i> \n\n ❗️Примечание: Уважаемый клиент, если вы не введете свои имя и фамилию из паспорта или ID-карты, ваш запрос может быть аннулирован!"
+      phone: "☎️ Введите свой номер телефона:\n\n <i>Пример: +998901234567</i>"
+      passportSeries: "🪪 Введите серийный номер вашего паспорта:\n\n Образец на картинке выше: AA0000001 \n\n ❗️Примечание: Уважаемый господин, если вы не введете серийный номер паспорта или удостоверения личности, ваш запрос может быть быть отменено!"
+      pinfl: "🪪 Введите номер вашего паспорта JShSHIR(PINFL):\n\n Образец на картинке выше: 30101800050014 \n\n ❗️Примечание: Уважаемый клиент, если вы не введете свой номер JShShIR(PINFL) со своего паспорт или ID-карта, возможно, Ваш запрос будет отменен!"
+      dateOfBirth: "🔢 Дата рождения, месяц, год в паспорте:\n\n <i>Пример: 24.04.2004</i>"
+      address: "🏡 Введите свой полный адрес:\n\nОбразец: Toshkent shahri, Yunusobod tumani 10-kvartal, 65/4/45"
+      branch: "📍 Выберите удобный филиал:"
+      passport: "🪪 Загрузите лицевую сторону паспорта (для подтверждения JShShIR и серийного номера): Образец на картинке выше\n\n
+       ‼️Внимание: При себе необходимо иметь биометрический паспорт или удостоверение личности Республики Узбекистан, иначе ваш запрос не будет принят!"
+      passportBack: "🪪 Загрузите обратную сторону паспорта (чтобы подтвердить JShSIR и серийный номер): Образец на картинке выше\n\n
+       ‼️️Внимание: При себе необходимо иметь биометрический паспорт или удостоверение личности Республики Узбекистан, иначе ваш запрос не будет принят!"
+      confirm: "Подтвердите правильность вашей информации?"
+      confirmCaption: "🪪Имя: %s\n☎️Телефон: %s\nПаспорт: %s\n🪪Pinfl: %s\n🔢День рождения: %s\n🏡Адрес: %s\n📍Филиал: %s"
+      message: "🥳 Ваш цифровой запрос #%s принят!"
+      warehouse: "№%s вам по вашему запросу\n\n
+            ✈️🆔 Авиа Cargo ID: <a><b>%s</b></a>\n\n
+            ✈️ Адрес авиа склада:\n
+            <a><code>收货人: %s\n
+            手机号码: 18335530701\n
+            北京市顺义区南法信旭辉空港中心C座1004 %s</code></a> 📌
+            (вы можете скопировать этот адрес, нажав на текст рядом с этой наклейкой)\n\n
+            Почтовый индекс Авиа: <a><code>101399</code></a>📌\n\n
+            **********\n\n
+            🚗🆔 Авто Cargo ID: <a><b>%s</b></a>\n\n
+            🚗 Адрес авто склада:\n
+            <a><code>收货人: %s \n
+            艾力: 13106720815 \n
+            地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a> 📌
+            (вы можете скопировать этот адрес, нажав на текст рядом с этой наклейкой)\n\n
+            Почтовый индекс aвто: <a><code>510440</code></a>📌"
+      info: "✈️🆔 Авиа Cargo ID: <b>%s</b> \n\n
+                  ✈️ Адрес авиа склада:\n
+                  <a><code>收货人: %s\n
+                  手机号码: 18335530701\n
+                  北京市顺义区南法信旭辉空港中心C座1004 %s</code></a>📌
+                  (вы можете скопировать этот адрес, нажав на текст рядом с этой наклейкой)\n\n
+                  Почтовый индекс aвиа: <a><code>101399</code></a>📌\n\n
+                  **********\n\n
+                  🚗🆔 Авто Cargo ID: <b>%s</b> \n\n
+                  🚗 Адрес авто склада:\n
+                  <a><code>收货人: %s \n
+                  艾力: 13106720815 \n
+                  地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a>📌
+                  (вы можете скопировать этот адрес, нажав на текст рядом с этой наклейкой)\n\n
+                  Почтовый индекс aвто: <a><code>510440</code></a>📌"
+      instruction_text: "❗️Уважаемый клиент, пожалуйста, напишите свой идентификационный код в первой и четвертой строках данного идентификационного адреса, данные, как показано в этом примере!\n\n
+            ❗️❗️❗В противном случае могут возникнуть проблемы с вашим грузом."
+      instruction_text_last: "🎯 После входа в заявку и ее заполнения таким образом, вам необходимо сделать скриншот экрана и подтвердить ID-код и адрес, данные вам ботом от этого администратора @cpost_uz."
+  en:
+    init: "Hello! Welcome to the official Telegram bot CPOST!
+     To fully use the bot, you must be a member of the channels %s!"
+#     To fully use the bot, you must be a member of the channels \n 1) %s \n 2) %s!"
+    welcome: "Hello. 🌟Welcome!"
+    joinError: "❌Membership not verified!"
+    chooseLang: "Choose language!"
+    chooseMenu: "Select the desired section!"
+    calculator:
+      text: "Dear customer, please select a tariff!"
+      text2: "How many kilograms of luggage do you want to take?"
+      resultText: "The price of your %s kg %s cargo\n\nDelivery to the Tashkent office will be $ %s\n\nDelivery to the regional center will be $ %s"
+      errorText: "Weight entered incorrectly!"
+    about:
+      contact:
+        file_id: "AgACAgIAAxkBAAEBAfll3s8rfVImZR847I-1KiPf6GKjcgACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+        caption: "📍Our address in Tashkent:\n
+        (Inside)\n\n
+        🚈 Metro: Nowza station\n
+        🚌 Bus: 9T, 127\n\n
+        📍  <a href='https://yandex.com/maps/-/CDBSQVYf'>Yandex Maps</a>\n
+        📍  <a href='https://maps.app.goo.gl/BVb2y7eTdteoG1kZ7'>Google Maps</a>\n
+        📍  <a href='https://go.2gis.com/z3bnl'>2Gis Maps</a>\n\n
+        ☎️ For Contact:\n
+        📞 Contact: +998901134477\n
+        🧑🏻‍💻 @cpost_uz"
+        location:
+          long: "69.223059"
+          lat: "41.288224"
+      videos:
+        use:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        check:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+        china_prog:
+          file_id: "BAACAgIAAxkBAAEBAeNl3s2-1uCkQVt4ouhUdYdKvjPpUQACij0AAm5l-Erz9muiOY6M1TQE"
+      about:
+        file_id: "AgACAgIAAxkBAAEBAZBl3snzJvlVwMTQ1AkuLTnmlqiy0AACzdIxG25l-Eq1wwSGBFmUnQEAAwIAA3gAAzQE"
+        caption: "📌 CPOST is a cargo logistics company with nearly 10 years of successful experience in the market of transport, logistics and trade services.\n
+      📌 We specialize in the delivery of goods from China, product sourcing, procurement and trade relations.\n\n
+      ✅ Our services\n
+       - Logistics services\n
+       - Finding equipment, techniques, devices\n
+       - Trade relations support\n
+       - Goods purchase services\n
+       ℹ️ CPOST - Cargo Express Delivery Service\n\n
+       <a href='https://cpost-express.uz'>Website</a> | <a href='https://www.instagram.com/cpostuz'>Instagram</a> | <a href='https://t.me/cpostuz'>Telegram</a>"
+      services:
+        avia:
+          file_id: "AgACAgIAAxkBAAEBAZdl3stCAqBZaJ2CIwkcTRvaD8fsLwAC09IxG25l-EoFA6goR1LdXQEAAwIAA3kAAzQE"
+          caption: "✈️ AIR CARGO DIRECTION: \n\n
+          🔘 There is no minimum weight\n
+          🔘 Your order will arrive within 7~14 days from the time it arrives at the warehouse in China.\n
+          🔘 This route is recommended for our customers who want to receive their order faster\n\n
+          👑 TARIFF PLAN PRICES:\n\n
+          📦 0kg ~ 1kg = 11$/KG\n
+          📦 1kg ~ 6kg = 10.5$/KG\n
+          📦 6kg ~ 30kg = 10$/KG\n
+          📦 30kg + = 9.5$/KG\n\n
+          📦 SERIES LOAD: 11.5$/KG\n\n\n
+          ❌ PROHIBITED PRODUCTS:\n
+          - Liquids, perfumes, etc\n
+          - Battery and accumulator equipment\n
+          - Cold weapons\n
+          - Medicines and medical equipment\n
+          - Brand products\n
+          - Phone, laptop\n
+          - Precious metals and stones\n
+          - Consumable products\n
+          - Products with SIM card and GPS\n
+          - Powder products"
+        auto:
+          file_id: "AgACAgIAAxkBAAEBAZll3stZJv9BdB1cEpao7Ch8IA3BjQAC1NIxG25l-EpQhq-CKtLcPAEAAwIAA3gAAzQE"
+          caption: "🚛 AUTO CARGO DIRECTION: \n\n
+          🔘 There is no minimum\n
+          🔘 The order will arrive within 15~25 days from the date of arrival at the warehouse in China. \n
+          🔘 This direction is suitable for those who want to feel the price of the order to be cheaper\n\n
+          👑 TARIFF PLAN PRICES:\n\n
+          📌 COMMON PRODUCTS:\n\n
+          📦 0kg ~ 1kg = 9$/KG\n
+          📦 1kg ~ 15kg = 8.5$/KG\n
+          📦 15kg +  = 8$/KG\n\n
+          📌 BATTERY, ACCUMULATOR, BRAND, LIQUIDS, PERFUMERY:\n\n
+          📦 0kg ~ 1kg = 10$/KG\n
+          📦 1kg+ = 9.5$/KG\n\n
+          ❌ PROHIBITED PRODUCTS: \n
+          - Cold weapons\n
+          - Medicines and medical equipment\n
+          - Phone\n
+          - Precious metals and stones\n
+          - Consumable products\n
+          - Products with SIM card and GPS"
+    search:
+      cargo: "Enter your Cargo ID!"
+      trek: "Enter your Track ID!"
+      notFound: "❌❌❌❌❌❌❌❌❌❌❌❌❌\nNo information found yet, please try again later."
+    registration:
+      name: "🪪 In order to register and get a CargoID, you need to complete the following sequence:\n\n 🔖 Enter your first and last name: \n<i> Example: Fakhrinddinov Azamatjon</i> \n\n ❗️Note: Dear customer, if you do not enter your name and surname from your passport or ID card, your request may be canceled!"
+      phone: "☎️ Enter your phone number:\n\n <i>Example: +998901234567</i>"
+      passportSeries: "🪪 Enter your passport serial number:\n\n Sample in the above image: AA0000001 \n\n ❗️Note: Dear Sir, if you do not enter your passport or ID card serial number, your request may be canceled! "
+      pinfl: "🪪 Enter your Passport JShSHIR(PINFL) number:\n\n Sample in the picture above: 30101800050014 \n\n ❗️Note: Dear customer, if you do not enter your JShShIR(Pinfl) number on your passport or ID card, your 'your row may be revoked!"
+      dateOfBirth: "🔢 Date, month, year of your birth in Passport:\n\n <i>Example: 24.04.2004</i>"
+      address: "🏡 Enter your full address:\n\nExample: Toshkent shahri, Yunusobod tumani 10-kvartal, 65/4/45"
+      branch: "📍 Choose a convenient branch:"
+      passport: "🪪 Upload the front side of your passport (to confirm JShShIR and serial number): Sample is in the picture above\n\n
+      ‼️Only a biometric passport or ID card of the Republic of Uzbekistan is required, otherwise your request will not be accepted.!"
+      passportBack: "🪪 Upload the back side of your passport (to confirm JShShIR and serial number): Sample is in the picture above\n\n
+      ‼️Only a biometric passport or ID card of the Republic of Uzbekistan is required, otherwise your request will not be accepted.!"
+      confirm: "✅Are you sure your information is correct?"
+      confirmCaption: "🪪First Name: %s\n☎️Phone: %s\nPassport: %s\n🪪Pinfl: %s\n🔢Birthday: %s\n🏡Address: %s\n📍Branch : %s"
+      message: "🥳 Your #%s digital request has been accepted!"
+      warehouse: "№%s so'rovingiz bo'yicha sizga\n\n
+            ✈️🆔 Avia Cargo ID: <b>%s</b>\n\n
+            ✈️ Avia warehouse address:\n
+            <a><code>收货人: %s\n
+            手机号码: 18335530701 \n
+            北京市顺义区南法信旭辉空港中心C座1004 %s</code></a>📌
+            (you can copy this address by clicking on the text next to this sticker)\n\n
+            Avia post code: <a><code>101399</code></a>📌\n\n
+            **********\n\n
+            🚗🆔 Avto Cargo ID: <b>%s</b> \n\n
+            🚗 Avto warehouse address:\n
+            <a><code>收货人: %s \n
+            艾力: 13106720815 \n
+            地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a>📌
+            (you can copy this address by clicking on the text next to this sticker)\n\n
+            Avto post code: <a><code>510440</code></a>📌"
+      info: "✈️🆔 Avia Cargo ID: <b>%s</b>\n\n
+                        ✈️ Avia warehouse address:\n
+                        <a><code>收货人: %s \n
+                        手机号码: 18335530701 \n
+                        北京市顺义区南法信旭辉空港中心C座1004 %s</code></a>📌
+                        (you can copy this address by clicking on the text next to this sticker)\n\n
+                        Avia post code: <a><code>101399</code></a>📌\n\n
+                        **********\n\n
+                        🚗🆔 Avto Cargo ID: <b>%s</b>\n\n
+                        🚗 Avto warehouse address:\n
+                        <a><code>收货人: %s \n
+                        艾力: 13106720815 \n
+                        地址: 广州市白云区白云湖街道夏茅南约商业街18号1108仓 %s</code></a>📌
+                        (you can copy this address by clicking on the text next to this sticker)\n\n
+                        Avto post code: <a><code>510440</code></a>📌"
+      instruction_text: "❗️Dear customer, please write your ID code in the 1st and 4th lines of this given ID address, data as in this example!\n\n
+             ❗️❗️❗️Otherwise, there may be a problem with your cargo."
+      instruction_text_last: "🎯 After entering the application and filling it out, take a screenshot and confirm the ID code and address given to you by the bot from this @cpost_uz admin."

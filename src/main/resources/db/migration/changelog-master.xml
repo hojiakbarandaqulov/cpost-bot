@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <include file="/db/migration/sql/v1-001-users.sql"/>
+    <include file="/db/migration/sql/v1-002-registration-requests.sql"/>
+    <include file="/db/migration/sql/v1-003-cargo-id-sequences.sql"/>
+    <include file="/db/migration/sql/v1-004-currencies.sql"/>
+    <include file="/db/migration/sql/v1-005-prices.sql"/>
+    <include file="/db/migration/sql/v1-006-photo-search-requests.sql"/>
+    <include file="/db/migration/sql/v1-007-add-user-to-photo-search-requests.sql"/>
+    <include file="/db/migration/sql/v1-008-add-from-and-to-columns-to-prices.sql"/>
+    <include file="/db/migration/sql/v1-009-drop-two-columns-from-price.sql"/>
+    <include file="/db/migration/sql/v1-010-add-three-columns-to-price.sql"/>
+</databaseChangeLog>

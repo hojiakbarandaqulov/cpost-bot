@@ -1,0 +1,26 @@
+services:
+  rabbit:
+    image: rabbitmq:3-management
+    container_name: cpost_rabbit
+    hostname: cpost
+    environment:
+      - RABBITMQ_DEFAULT_USER=cpost
+      - RABBITMQ_DEFAULT_PASS=cpost4162
+    expose:
+      - "5672"
+      - "15672"
+#    ports:
+#      - "4162:15672"
+    volumes:
+      - "rabbitmq_data:/var/lib/rabbitmq"
+    networks:
+      cpost-network:
+        ipv4_address: 10.10.0.7
+networks:
+  cpost-network:
+      name: cpostnetwork
+      external: true
+volumes:
+  rabbitmq_data:
+    name: bot_rabbitmq_data
+    driver: local

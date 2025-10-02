@@ -1,0 +1,16 @@
+services:
+  cpost-bot:
+    build:
+      context: .
+      dockerfile: dockerfile
+    container_name: cpost_bot
+    expose:
+      - "9091"
+    networks:
+      cpost-network:
+        ipv4_address: 10.10.0.5
+    restart: "always"
+networks:
+  cpost-network:
+    name: cpostnetwork
+    external: true

@@ -1,0 +1,25 @@
+services:
+  redis:
+    image: redis:7.0.0
+    container_name: cpost_redis
+    expose:
+      - "6379"
+    environment:
+      - "ALLOW_EMPTY_PASSWORD=yes"
+    volumes:
+      - "redis_data:/var/lib/redis"
+      - "redis_config:/usr/local/etc/redis/redis.conf"
+    networks:
+      cpost-network:
+        ipv4_address: 10.10.0.6
+networks:
+  cpost-network:
+    name: cpostnetwork
+    external: true
+volumes:
+  redis_data:
+    name: bot_redis_data
+    driver: local
+  redis_config:
+    name: bot_redis_config
+    driver: local
